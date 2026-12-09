@@ -1,0 +1,66 @@
+.mini-takvim-kutucugu {
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-takvim-baslik {
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  color: var(--text-heading);
+  text-transform: capitalize;
+}
+
+.mini-takvim-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  flex: 1;
+}
+
+.mini-takvim-gun-isim {
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+.mini-takvim-hucre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 32px;
+  font-size: 0.8rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+}
+
+.mini-takvim-hucre.bugun {
+  background-color: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.gun-sayi {
+  margin-top: 2px;
+}
+
+.nokta-konteyner {
+  display: flex;
+  gap: 2px;
+  margin-top: 2px;
+}
+
+.nokta {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+
+/* Nokta Renkleri */
+.nokta-sari { background-color: #f59e0b; }
+.nokta-kirmizi { background-color: #ef4444; }
+.nokta-yesil { background-color: #10b981; }
+.nokta-mavi { background-color: #3b82f6; }

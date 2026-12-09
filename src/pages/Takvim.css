@@ -1,0 +1,258 @@
+.takvim-baslik-satiri {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+  flex-wrap: wrap;
+}
+
+.ay-gezinme {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.ay-gezinme-buton {
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--text-heading);
+}
+
+.ay-gezinme-buton:hover {
+  transform: scale(1.08);
+  border-color: var(--accent);
+}
+
+.ay-baslik {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  min-width: 170px;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.bugune-git-buton {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.bugune-git-buton:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.takvim-izgara {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.takvim-gun-basligi {
+  background: var(--surface);
+  padding: 0.6rem 0.4rem;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.takvim-gun-hucresi {
+  background: var(--surface);
+  min-height: 96px;
+  padding: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+
+.takvim-gun-hucresi:hover {
+  background: var(--surface-hover);
+}
+
+.takvim-gun-hucresi.disi-ay {
+  opacity: 0.4;
+}
+
+.takvim-gun-hucresi.secili {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.takvim-gun-numarasi {
+  width: 1.6rem;
+  height: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.takvim-gun-hucresi.bugun .takvim-gun-numarasi {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+
+.takvim-etkinlik-yongesi {
+  font-size: 0.66rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.takvim-etkinlik-yongesi.kaynak-teslim {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.takvim-etkinlik-yongesi.kaynak-proje {
+  background: rgba(234, 179, 8, 0.14);
+  color: #a16d00;
+}
+
+.takvim-etkinlik-yongesi.kaynak-ders {
+  background: rgba(34, 197, 94, 0.14);
+  color: #1a9850;
+}
+
+@media (prefers-color-scheme: dark) {
+  .takvim-etkinlik-yongesi.kaynak-proje {
+    color: #f2c94c;
+  }
+
+  .takvim-etkinlik-yongesi.kaynak-ders {
+    color: #4ade80;
+  }
+}
+
+.takvim-lejant {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.takvim-lejant span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.takvim-lejant i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.takvim-fazla-etiket {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  padding-left: 0.2rem;
+}
+
+@media (max-width: 700px) {
+  .takvim-gun-hucresi {
+    min-height: 64px;
+  }
+
+  .takvim-etkinlik-yongesi {
+    display: none;
+  }
+}
+
+.gun-detay-paneli {
+  margin-top: 1.3rem;
+}
+
+.gun-detay-baslik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.gun-detay-baslik h2 {
+  text-transform: capitalize;
+}
+
+.gun-detay-kapat {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.gun-detay-kapat:hover {
+  color: var(--text-heading);
+}
+
+.gun-etkinlik-satiri {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.gun-etkinlik-saat {
+  font-size: 0.78rem;
+  color: var(--accent);
+  font-weight: 600;
+  min-width: 44px;
+}
+
+.gun-etkinlik-baslik {
+  flex: 1;
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+}
+
+.gun-form input[type='time'] {
+  flex: 0 0 auto;
+  min-width: 110px;
+}
+.takvim-etkinlik-yongesi {
+  font-size: 0.66rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 600;
+  
+  /* YENİ EKLENEN KISIM: 2 Satır sınırı ve sığmazsa ... (ellipsis) */
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* 2 satıra izin verir */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}

@@ -1,0 +1,148 @@
+.pomodoro-kutucugu {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.pomodoro-mod-secimi {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.pomodoro-mod-secimi button {
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pomodoro-mod-secimi button.aktif {
+  color: var(--accent);
+  background: var(--accent-bg);
+  border-color: transparent;
+}
+
+.pomodoro-ozel-sure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.pomodoro-ozel-sure input {
+  width: 4.5rem;
+  text-align: center;
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.4rem;
+  color: var(--text-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.pomodoro-ozel-sure input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.pomodoro-ozel-sure span {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.pomodoro-sayac {
+  font-size: 4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -2px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin: 0.5rem 0 1.2rem;
+}
+
+.pomodoro-kontroller {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.pomodoro-kontroller button {
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition:
+    filter 0.15s ease,
+    transform 0.15s ease;
+}
+
+.pomodoro-kontroller .baslat-buton {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+
+.pomodoro-kontroller .sifirla-buton {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.pomodoro-kontroller button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.aliskanlik-satiri {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.aliskanlik-adi {
+  font-weight: 600;
+  color: var(--text-heading);
+  min-width: 120px;
+}
+
+.aliskanlik-gunler {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.gun-dugmesi {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.gun-dugmesi.dolu {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-color: transparent;
+  color: #fff;
+}

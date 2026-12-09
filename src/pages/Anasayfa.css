@@ -1,0 +1,111 @@
+/* --- ÜST BİLGİ VE YENİLEME BUTONU --- */
+.anasayfa-ust-bilgi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.anasayfa-ust-bilgi h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: var(--text-heading);
+  letter-spacing: -0.5px;
+}
+
+.yenile-buton {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: all var(--gecis);
+}
+
+.yenile-buton:hover {
+  background: var(--accent-bg);
+  color: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.yenile-buton:active {
+  transform: translateY(1px);
+}
+.anasayfa {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.anasayfa-izgara {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Sütunlu Ana İskelet */
+  grid-auto-rows: minmax(200px, auto); /* Minimum hücre yüksekliği */
+  gap: 1.25rem;
+}
+
+/* Kapsayıcı hücreler - İçindeki widget'ı tam doldurması için */
+.bento-hucre {
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-hucre > div {
+  height: 100%;
+  flex: 1;
+}
+
+/* BENTO KUTUSU BOYUTLARI */
+.span-2-col { grid-column: span 2; }
+.span-3-col { grid-column: span 3; }
+.span-4-col { grid-column: span 4; }
+.span-2-row { grid-row: span 2; }
+
+/* Mobil ve Tablet Uyumluluğu */
+@media (max-width: 1024px) {
+  .anasayfa-izgara { grid-template-columns: repeat(2, 1fr); }
+  .span-3-col, .span-4-col { grid-column: span 2; }
+}
+
+@media (max-width: 600px) {
+  .anasayfa-izgara { grid-template-columns: 1fr; }
+  .span-2-col, .span-3-col, .span-4-col { grid-column: span 1; }
+  .span-2-row { grid-row: auto; }
+}
+/* --- SAAT VE TAKVİM BİRLEŞİK KUTUSU --- */
+.zaman-takvim-birlesik {
+  display: flex;
+  flex-direction: row;
+  padding: 0; /* Dış kutunun boşluğunu siliyoruz, içindekiler halledecek */
+  overflow: hidden;
+}
+
+.zaman-yarisi, .takvim-yarisi {
+  flex: 1; /* Kutuyu tam ortadan %50 - %50 böler */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Araya şık bir dikey çizgi çekiyoruz */
+.zaman-yarisi {
+  border-right: 1px solid var(--border);
+}
+
+/* İçerideki bileşenlerin kendi kutu gölgelerini ve arka planlarını iptal ediyoruz */
+.zaman-takvim-birlesik .kutucuk {
+  box-shadow: none;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  height: 100%;
+  margin: 0;
+}

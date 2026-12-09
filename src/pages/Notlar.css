@@ -1,0 +1,20 @@
+.not-listesi li {
+  align-items: flex-start;
+}
+
+.not-govde {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.not-govde > span:first-child {
+  color: var(--text-heading);
+  overflow-wrap: anywhere;
+}
+
+.not-tarih {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,34 @@
+.hava-mesaj {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.hava-ana {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.hava-emoji {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.hava-sicaklik {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  letter-spacing: -1px;
+}
+
+.hava-aciklama {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.hava-ruzgar {
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}

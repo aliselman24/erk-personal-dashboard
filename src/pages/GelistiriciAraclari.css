@@ -1,0 +1,84 @@
+.araclar-izgara {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.arac-kutucugu textarea,
+.arac-kutucugu input {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.75rem;
+  color: var(--text-heading);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.arac-kutucugu textarea:focus,
+.arac-kutucugu input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.arac-satiri {
+  display: flex;
+  gap: 0.6rem;
+  margin: 0.7rem 0;
+  flex-wrap: wrap;
+}
+
+.arac-satiri input {
+  flex: 1;
+  min-width: 140px;
+}
+
+.arac-kutucugu button {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 1.1rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    filter 0.15s ease,
+    transform 0.15s ease;
+  align-self: flex-start;
+  margin-top: 0.7rem;
+}
+
+.arac-kutucugu button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.arac-sonuc {
+  margin-top: 0.7rem;
+}
+
+.arac-hata {
+  margin-top: 0.6rem;
+  color: var(--danger);
+  font-size: 0.85rem;
+}
+
+.eslesme-listesi {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+.eslesme-listesi span {
+  background: var(--accent-bg);
+  color: var(--accent);
+  padding: 0.3rem 0.55rem;
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}

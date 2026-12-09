@@ -1,0 +1,124 @@
+.github-ayar-formu {
+  max-width: 420px;
+}
+
+.github-profil {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.github-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.github-profil-ad {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-heading);
+}
+
+.github-profil-alt {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.github-istatistikler {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.github-istatistikler strong {
+  color: var(--text-heading);
+}
+
+.github-degistir-buton {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-left: auto;
+  align-self: flex-start;
+}
+
+.github-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+}
+
+.dil-satiri {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.85rem;
+}
+
+.dil-noktasi {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dil-adi {
+  min-width: 90px;
+  color: var(--text-heading);
+  font-weight: 600;
+}
+
+.dil-cubugu-dis {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-hover);
+  overflow: hidden;
+}
+
+.dil-cubugu-ic {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.dil-yuzde {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  min-width: 32px;
+  text-align: right;
+}
+
+.aktivite-listesi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.aktivite-listesi li {
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.aktivite-listesi li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.aktivite-listesi strong {
+  color: var(--text-heading);
+}

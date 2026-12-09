@@ -1,0 +1,321 @@
+:root {
+  --bg: #faf8ff;
+  --surface: #ffffff;
+  --surface-hover: #f4effe;
+  --border: #e9e0fb;
+  --text: #5c5770;
+  --text-muted: #948fa8;
+  --text-heading: #221f33;
+  --accent: #7c3aed;
+  --accent-2: #ec4899;
+  --accent-bg: rgba(124, 58, 237, 0.11);
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.11);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow-sm: 0 1px 2px rgba(38, 42, 65, 0.05);
+  --shadow: 0 16px 32px -16px rgba(38, 42, 65, 0.18);
+  --gecis: 0.2s cubic-bezier(0.25, 0.8, 0.4, 1);
+
+  --sans:
+    'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171225;
+    --surface: #211a33;
+    --surface-hover: #2b2242;
+    --border: #382c52;
+    --text: #c3bcd9;
+    --text-muted: #8a82a3;
+    --text-heading: #f7f4fd;
+    --accent: #a78bfa;
+    --accent-2: #f472b6;
+    --accent-bg: rgba(167, 139, 250, 0.18);
+    --danger: #ff8585;
+    --danger-bg: rgba(255, 133, 133, 0.15);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.6);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 var(--sans);
+  letter-spacing: 0.1px;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.uygulama-govdesi {
+  display: flex;
+  flex: 1;
+  min-height: 100svh;
+}
+
+.sayfa-icerik {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1.75rem 1.5rem 3rem;
+}
+
+@media (max-width: 860px) {
+  .sayfa-icerik {
+    padding-top: 4.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sayfa-icerik {
+    padding: 4.5rem 1rem 2.5rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-heading);
+  font-weight: 600;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 1.15rem;
+  letter-spacing: -0.2px;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button,
+a {
+  transition:
+    transform var(--gecis),
+    filter var(--gecis),
+    color var(--gecis),
+    background var(--gecis),
+    border-color var(--gecis);
+}
+
+input,
+button {
+  color-scheme: inherit;
+}
+
+::selection {
+  background: var(--accent-bg);
+  color: var(--text-heading);
+}
+
+/* Ortak kutucuk (widget) kartı */
+.kutucuk {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--gecis),
+    box-shadow var(--gecis),
+    border-color var(--gecis);
+}
+
+.kutucuk:hover {
+  transform: translateY(-3px) scale(1.008);
+  box-shadow: var(--shadow);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.kutucuk-baslik {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+/* =========================================
+   DİNAMİK TEMA SİSTEMİ (Renk Ahenkleri)
+========================================= */
+
+/* --- 1. DERİN OKYANUS TEMASI --- */
+[data-theme="okyanus"] {
+  --accent: #0284c7;
+  --accent-2: #0ea5e9;
+  --accent-bg: rgba(2, 132, 199, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="okyanus"] {
+    --bg: #040f1a;             /* Hafif lacivert alt tonlu siyah */
+    --surface: #0a192f;        /* Okyanus grisi/mavisi kartlar */
+    --surface-hover: #112240;
+    --border: #1e293b;
+    --accent: #0ea5e9;
+    --accent-bg: rgba(14, 165, 233, 0.15);
+    --shadow-glow: 0 0 15px rgba(14, 165, 233, 0.25);
+  }
+}
+
+/* --- 2. ZÜMRÜT ORMAN TEMASI --- */
+[data-theme="orman"] {
+  --accent: #059669;
+  --accent-2: #10b981;
+  --accent-bg: rgba(5, 150, 105, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="orman"] {
+    --bg: #050f0c;             /* Orman yeşili alt tonlu siyah */
+    --surface: #064e3b;        /* Çok koyu zümrüt kartlar */
+    --surface-hover: #065f46;
+    --border: #065f46;
+    --accent: #10b981;
+    --accent-bg: rgba(16, 185, 129, 0.15);
+    --shadow-glow: 0 0 15px rgba(16, 185, 129, 0.25);
+  }
+}
+
+/* --- 3. KIZIL GÜNBATIMI TEMASI --- */
+[data-theme="gunbatimi"] {
+  --accent: #e11d48;
+  --accent-2: #f43f5e;
+  --accent-bg: rgba(225, 29, 72, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="gunbatimi"] {
+    --bg: #140508;             /* Bordo alt tonlu siyah */
+    --surface: #4c0519;        /* Şarap rengi kartlar */
+    --surface-hover: #881337;
+    --border: #881337;
+    --accent: #f43f5e;
+    --accent-bg: rgba(244, 63, 94, 0.15);
+    --shadow-glow: 0 0 15px rgba(244, 63, 94, 0.25);
+  }
+}
+/* =========================================
+   SOFT & MİNİMALİST TEMALAR (Aydınlık mod uyumlu)
+========================================= */
+
+/* --- 4. SOFT LİLA TEMASI --- */
+[data-theme="lila"] {
+  --bg: #fcfaff;             /* Arka planda çok hafif, belli belirsiz lila esintisi */
+  --surface: #ffffff;
+  --accent: #8b5cf6;         /* Göz yormayan soft mor */
+  --accent-2: #a78bfa;
+  --accent-bg: rgba(139, 92, 246, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="lila"] {
+    --bg: #0b090f;
+    --surface: #15121e;
+    --surface-hover: #1f1b2d;
+    --border: #2e2842;
+    --accent: #a78bfa;
+    --accent-bg: rgba(167, 139, 250, 0.15);
+  }
+}
+
+/* --- 5. ADAÇAYI YEŞİLİ TEMASI --- */
+[data-theme="adacayi"] {
+  --bg: #f8faf9;             /* Ferah, tertemiz kırık beyaz */
+  --surface: #ffffff;
+  --accent: #14b8a6;         /* Soft turkuaz / nane yeşili */
+  --accent-2: #2dd4bf;
+  --accent-bg: rgba(20, 184, 166, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="adacayi"] {
+    --bg: #050a09;
+    --surface: #0a1412;
+    --surface-hover: #0f1f1c;
+    --border: #132b27;
+    --accent: #2dd4bf;
+    --accent-bg: rgba(45, 212, 191, 0.15);
+  }
+}
+
+/* --- 6. TATLI ŞEFTALİ TEMASI --- */
+[data-theme="seftali"] {
+  --bg: #fffaf9;             /* Çok hafif sıcak bir beyaz */
+  --surface: #ffffff;
+  --accent: #f97316;         /* Enerjik ama soft şeftali turuncusu */
+  --accent-2: #fb923c;
+  --accent-bg: rgba(249, 115, 22, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="seftali"] {
+    --bg: #0f0705;
+    --surface: #1a0d0a;
+    --surface-hover: #291510;
+    --border: #3b1d16;
+    --accent: #fb923c;
+    --accent-bg: rgba(251, 146, 60, 0.15);
+  }
+}
+/* =========================================
+   16'LI AYDINLIK TEMA SİSTEMİ 
+========================================= */
+
+[data-theme="okyanus"] { --accent: #0ea5e9; --accent-2: #38bdf8; --accent-bg: rgba(14, 165, 233, 0.08); }
+[data-theme="orman"] { --accent: #10b981; --accent-2: #34d399; --accent-bg: rgba(16, 185, 129, 0.08); }
+[data-theme="gunbatimi"] { --accent: #f43f5e; --accent-2: #fb7185; --accent-bg: rgba(244, 63, 94, 0.08); }
+
+[data-theme="lila"] { --accent: #8b5cf6; --accent-2: #a78bfa; --accent-bg: rgba(139, 92, 246, 0.08); }
+[data-theme="adacayi"] { --accent: #14b8a6; --accent-2: #2dd4bf; --accent-bg: rgba(20, 184, 166, 0.08); }
+[data-theme="seftali"] { --accent: #f97316; --accent-2: #fb923c; --accent-bg: rgba(249, 115, 22, 0.08); }
+[data-theme="gunisigi"] { --accent: #f59e0b; --accent-2: #fbbf24; --accent-bg: rgba(245, 158, 11, 0.08); }
+
+[data-theme="kiraz"] { --accent: #ec4899; --accent-2: #f472b6; --accent-bg: rgba(236, 72, 153, 0.08); }
+[data-theme="limonata"] { --accent: #eab308; --accent-2: #facc15; --accent-bg: rgba(234, 179, 8, 0.08); }
+[data-theme="nane"] { --accent: #06b6d4; --accent-2: #22d3ee; --accent-bg: rgba(6, 182, 212, 0.08); }
+[data-theme="uzum"] { --accent: #d946ef; --accent-2: #e879f9; --accent-bg: rgba(217, 70, 239, 0.08); }
+
+[data-theme="geceyarisi"] { --accent: #475569; --accent-2: #64748b; --accent-bg: rgba(71, 85, 105, 0.08); }
+[data-theme="matcha"] { --accent: #84cc16; --accent-2: #a3e635; --accent-bg: rgba(132, 204, 22, 0.08); }
+[data-theme="kiremit"] { --accent: #ef4444; --accent-2: #f87171; --accent-bg: rgba(239, 68, 68, 0.08); }
+[data-theme="kahve"] { --accent: #78716c; --accent-2: #a8a29e; --accent-bg: rgba(120, 113, 108, 0.08); }

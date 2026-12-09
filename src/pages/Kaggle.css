@@ -1,0 +1,28 @@
+.kaggle-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+}
+
+.kaggle-satiri {
+  display: block;
+  text-decoration: none;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.kaggle-satiri:last-child {
+  border-bottom: none;
+}
+
+.kaggle-satiri-baslik {
+  color: var(--text-heading);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.kaggle-satiri-alt {
+  margin-top: 0.2rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,73 @@
+.proje-form {
+  flex-wrap: wrap;
+}
+
+.proje-form select {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.6rem;
+  color: var(--text-heading);
+  font-size: 0.9rem;
+}
+
+.proje-listesi li {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.proje-govde {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.proje-ad {
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.proje-aciklama {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.proje-son-tarih {
+  font-size: 0.76rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.proje-yan {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.durum-etiketi {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+}
+
+.durum-etiketi.planlaniyor {
+  color: var(--text-muted);
+  background: var(--surface-hover);
+}
+
+.durum-etiketi.devam-ediyor {
+  color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.durum-etiketi.tamamlandi {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.14);
+}

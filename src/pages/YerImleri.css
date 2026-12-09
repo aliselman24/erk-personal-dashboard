@@ -1,0 +1,34 @@
+.yer-imi-govde {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.yer-imi-baslik {
+  color: var(--text-heading);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.yer-imi-baslik:hover {
+  color: var(--accent);
+}
+
+.yer-imi-alt-satir {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.yer-imi-etiket {
+  background: var(--accent-bg);
+  color: var(--accent);
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+}

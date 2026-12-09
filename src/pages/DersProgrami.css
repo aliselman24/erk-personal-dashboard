@@ -1,0 +1,76 @@
+.ders-form select {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.6rem;
+  color: var(--text-heading);
+  font-size: 0.9rem;
+}
+
+.ders-form input[type='time'] {
+  flex: 0 0 auto;
+  min-width: 110px;
+}
+
+.ders-satiri {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.ders-gun {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent);
+  min-width: 70px;
+}
+
+.ders-saat {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ders-adi {
+  color: var(--text-heading);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.bolum-baslik {
+  margin: 2rem 0 1rem;
+}
+
+.teslim-govde {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.teslim-baslik {
+  color: var(--text-heading);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.teslim-geri-sayim {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.teslim-geri-sayim.yakin {
+  color: var(--danger);
+}
+
+.teslim-geri-sayim.normal {
+  color: var(--accent);
+}
+
+.teslim-geri-sayim.gecti {
+  color: var(--text-muted);
+}

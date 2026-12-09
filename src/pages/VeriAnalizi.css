@@ -1,0 +1,110 @@
+.analiz-izgara {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.grafik-kutucugu {
+  position: relative;
+}
+
+.bar-grafik {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 160px;
+  margin-top: 1.4rem;
+  border-bottom: 1px solid var(--gridline, var(--border));
+  padding-bottom: 2px;
+}
+
+.bar-sutun {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  min-width: 0;
+  cursor: default;
+}
+
+.bar-cubuk {
+  width: 100%;
+  max-width: 24px;
+  background: var(--accent);
+  border-radius: 4px 4px 0 0;
+  transition: filter 0.15s ease;
+}
+
+.bar-sutun:hover .bar-cubuk {
+  filter: brightness(1.15);
+}
+
+.bar-eksen-etiketleri {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.5rem;
+}
+
+.bar-eksen-etiket {
+  flex: 1;
+  text-align: center;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  min-width: 0;
+}
+
+.grafik-ipucu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 0.78rem;
+  color: var(--text-heading);
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  pointer-events: none;
+}
+
+.yatay-bar-satiri {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.yatay-bar-satiri:last-child {
+  margin-bottom: 0;
+}
+
+.yatay-bar-etiket {
+  min-width: 100px;
+  font-size: 0.85rem;
+  color: var(--text-heading);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.yatay-bar-dis {
+  flex: 1;
+  height: 20px;
+  background: var(--surface-hover);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.yatay-bar-ic {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.2s ease;
+}
+
+.yatay-bar-deger {
+  min-width: 38px;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}

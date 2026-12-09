@@ -1,0 +1,36 @@
+.saat-kutucugu {
+  text-align: center;
+}
+
+.selamlama {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.5rem;
+}
+
+.saat {
+  font-size: 2.75rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.tarih {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+@media (max-width: 480px) {
+  .saat {
+    font-size: 2.2rem;
+  }
+}

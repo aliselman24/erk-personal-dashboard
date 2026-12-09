@@ -1,0 +1,26 @@
+.gorev-etiket {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex: 1;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.gorev-etiket input[type='checkbox'] {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.gorev-etiket span {
+  overflow-wrap: anywhere;
+  color: var(--text-heading);
+}
+
+.tamamlandi .gorev-etiket span {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}

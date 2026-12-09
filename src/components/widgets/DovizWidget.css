@@ -1,0 +1,52 @@
+.doviz-kutucugu {
+  display: flex;
+  flex-direction: column;
+}
+
+.doviz-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+  flex: 1;
+}
+
+.doviz-kart {
+  background: var(--accent-bg);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4rem;
+  border: 1px solid transparent;
+  transition: border-color var(--gecis), transform var(--gecis);
+}
+
+.doviz-kart:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.doviz-birim {
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+}
+
+.doviz-deger {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  font-variant-numeric: tabular-nums;
+}
+
+.doviz-tarih {
+  margin-top: auto;
+  padding-top: 1.2rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+}
